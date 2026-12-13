@@ -56,7 +56,7 @@
         "@biomejs/biome": "2.6.10",
         "@release-it/bumper": "8.0.1",
         "@types/bun": "1.4.5",
-        "@types/node": "26.6.11",
+        "@types/node": "26.6.12",
         "@typescript/typescript6": "6.0.2",
         "@vitest/coverage-v8": "5.1.2",
         "@vitest/ui": "5.1.2",
